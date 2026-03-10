@@ -1,0 +1,102 @@
+body {
+  background-color: #FFFBF1;
+  color: #E36A6A;
+  font-family: "Bricolage Grotesque", sans-serif;
+  margin: 0;
+  padding: 40px 0;
+}
+
+h1, h2, h3 {
+	font-family: "Bricolage Grotesque", sans-serif;
+	color: #FFB2B2;
+	font-size: 25px;
+}
+
+h1 {
+	color: #FFB2B2;
+	font-family: "Story Script", sans-serif;
+	font-size: 30px;
+	text-align: center;
+	margin: 0 auto 20px auto;
+	width: 100%; 
+}
+
+.list-inline a {
+  color: #E36A6A;
+  font-size: 20px;
+}
+
+.list-inline a:hover {
+  color: #4F772D;
+}
+
+.list-inline i {
+  font-size: 25px;
+  margin-left: 5px;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 700px;  
+  margin: 0 auto;    
+  padding: 20px;
+  display: flex;
+  flex-direction: column;  
+  gap: 20px;              
+}
+
+
+.card-white {
+  width: 100%;
+  max-width: 500px;
+  margin: 10px auto;
+  background: #C1E59F;
+  border: 2px solid #A3D78A;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .card-white {
+    max-width: 100%; 
+  }
+ }
+
+.btn-blue {
+  background-color: #FFB2B2;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #E36A6A;
+  transform: scale(1.05);
+}
+
+img {
+  width: 200px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+}
+
